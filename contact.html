@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Visit Morrow & Grain in East Village, NYC. Location, daily hours, contact details, public transit info, and order ahead / event catering inquiry form.">
+  <title>Visit & Contact — Morrow & Grain Bakery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "Morrow & Grain",
+    "telephone": "+1-212-555-0194",
+    "email": "hello@morrowgrain.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "12 Meadow Street",
+      "addressLocality": "New York",
+      "addressRegion": "NY",
+      "postalCode": "10009",
+      "addressCountry": "US"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="topline"><span>Open daily from 7:30</span><span>Warm bread, good company</span><a href="contact.html">Find us <span aria-hidden="true">↗</span></a></div>
+  <header class="site-header">
+    <div class="wrap nav-wrap">
+      <a class="wordmark" href="index.html" aria-label="Morrow and Grain home"><span class="wordmark-symbol">M</span><span>Morrow <i>&</i> Grain</span></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu"><span></span><span></span></button>
+      <nav id="siteNav" class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">Our story</a>
+        <a href="menu.html">The menu</a>
+        <a class="active" href="contact.html">Visit</a>
+        <a class="nav-cta" href="#order">Order ahead <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap" style="padding-top: clamp(3rem, 6vw, 5rem); padding-bottom: 2rem;">
+      <p class="kicker">East Village / New York</p>
+      <h1 style="font-family: var(--serif); font-size: clamp(2.8rem, 5vw, 5rem); font-weight: 500; margin: 0 0 1rem; line-height: 1;">Visit & Contact</h1>
+      <p style="max-width: 580px; color: var(--muted); font-size: 1.1rem; line-height: 1.8;">Find us just off Meadow Street. We are open 7 days a week for morning pastries, sourdough loaves, and coffee.</p>
+    </section>
+
+    <section class="visit-section wrap split-section" style="padding-top: 1rem; padding-bottom: 4rem;">
+      <div class="section-copy">
+        <p class="kicker">Hours & Location</p>
+        <h2>Come say hello.</h2>
+        <div class="visit-meta">
+          <div>
+            <strong>Address</strong>
+            <span>12 Meadow Street, New York, NY 10009</span>
+          </div>
+          <div>
+            <strong>Store Hours</strong>
+            <span>Monday – Sunday: 7:30 AM — 5:00 PM</span>
+          </div>
+          <div>
+            <strong>Contact & Inquiries</strong>
+            <span>+1 212 555 0194 | hello@morrowgrain.com</span>
+          </div>
+          <div>
+            <strong>Public Transit</strong>
+            <span>L Train to 1st Ave Station (3 blocks) | F Train to 2nd Ave</span>
+          </div>
+        </div>
+      </div>
+      <div class="map-card" style="min-height: 380px;">
+        <div class="map-grid"></div>
+        <div class="map-pin">M<span>&</span>G</div>
+        <div class="map-label">12 Meadow Street<br><small>East Village, NYC</small></div>
+      </div>
+    </section>
+
+    <!-- Lead Capture Funnel / Order Ahead Form -->
+    <section class="baker-assist wrap" id="order" aria-labelledby="order-title">
+      <div>
+        <p class="kicker">Order Ahead & Catering</p>
+        <h2 id="order-title">Inquiry Form</h2>
+        <p>Planning a morning meeting, weekend brunch, or custom bread box? Send us your order details in advance and our team will confirm availability.</p>
+      </div>
+      <form class="baker-form" data-contact-form style="gap: 1rem;">
+        <div>
+          <label for="contact-name" style="display: block; font-size: 0.82rem; margin-bottom: 0.3rem;">Your Name</label>
+          <input id="contact-name" name="name" type="text" placeholder="Jane Doe" required style="width: 100%;">
+        </div>
+        <div>
+          <label for="contact-email" style="display: block; font-size: 0.82rem; margin-bottom: 0.3rem;">Email Address</label>
+          <input id="contact-email" name="email" type="email" placeholder="jane@example.com" required style="width: 100%;">
+        </div>
+        <div>
+          <label for="contact-type" style="display: block; font-size: 0.82rem; margin-bottom: 0.3rem;">Inquiry Type</label>
+          <select id="contact-type" name="type" required style="width: 100%; border: 1px solid rgba(31,45,36,.35); background: var(--paper); color: var(--ink); padding: .85rem 1rem; font: inherit;">
+            <option value="pickup">Order Ahead Pickup (Next Day)</option>
+            <option value="catering">Group Catering (10+ people)</option>
+            <option value="wholesale">Wholesale & Special Request</option>
+          </select>
+        </div>
+        <div>
+          <label for="contact-details" style="display: block; font-size: 0.82rem; margin-bottom: 0.3rem;">Items / Order Notes</label>
+          <input id="contact-details" name="details" type="text" placeholder="2 Country Sourdough, 4 Croissants for 8:30 AM" required style="width: 100%;">
+        </div>
+        <button class="button button-dark" type="submit" style="justify-content: center; width: 100%; margin-top: 0.5rem;">Submit Inquiry <span aria-hidden="true">→</span></button>
+        <p class="assist-status" data-contact-status role="status" aria-live="polite">We usually respond within 2 hours during store operating hours.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-main">
+      <a class="wordmark footer-mark" href="index.html"><span class="wordmark-symbol">M</span><span>Morrow <i>&</i> Grain</span></a>
+      <p>Small batch, every day.</p>
+      <div class="footer-links">
+        <a href="about.html">Our story</a>
+        <a href="menu.html">The menu</a>
+        <a href="contact.html">Visit</a>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© 2026 Morrow & Grain</span>
+      <span>Good bread, often.</span>
+    </div>
+  </footer>
+
+  <script>
+    const menuButton = document.querySelector('.menu-button');
+    const nav = document.querySelector('.site-nav');
+    menuButton.addEventListener('click', () => {
+      const open = menuButton.getAttribute('aria-expanded') === 'true';
+      menuButton.setAttribute('aria-expanded', String(!open));
+      menuButton.setAttribute('aria-label', open ? 'Open menu' : 'Close menu');
+      nav.classList.toggle('is-open', !open);
+    });
+
+    const contactForm = document.querySelector('[data-contact-form]');
+    const contactStatus = document.querySelector('[data-contact-status]');
+    contactForm.addEventListener('submit', event => {
+      event.preventDefault();
+      const formData = new FormData(contactForm);
+      const name = formData.get('name');
+      const type = formData.get('type');
+      contactStatus.textContent = `Thank you, ${name}! Your ${type} inquiry has been received. We'll send confirmation shortly.`;
+      contactForm.reset();
+    });
+  </script>
+</body>
+</html>
