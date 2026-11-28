@@ -3,7 +3,7 @@
   # 🥖 Morrow & Grain — Neighborhood Bakery
 
   <p align="center">
-    <b>A world-class, artisan neighborhood bakery website engineered with zero dependencies, responsive design tokens, and structured Schema.org metadata.</b>
+    <b>An artisan neighborhood bakery website engineered with zero dependencies, responsive design tokens, and structured Schema.org metadata.</b>
   </p>
 
   <p align="center">
